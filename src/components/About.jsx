@@ -32,8 +32,7 @@ export default function About() {
         {/* Headline */}
         <div className="reveal">
           <p className="about-headline font-display">
-            A 3rd-semester{' '}
-            <span className="accent">CSE (AI/ML)</span>{' '}
+            A <span className="accent">CSE (AI/ML)</span>{' '}
             student at Parul University, shipping production-grade web apps for real clients.
           </p>
         </div>
@@ -53,12 +52,6 @@ export default function About() {
           </div>
 
           <div className="about-stats">
-            <div className="stat-card">
-              <div className="stat-number font-display">
-                3<sup style={{ fontSize: '0.75rem' }}>rd</sup>
-              </div>
-              <div className="stat-label font-mono">Semester</div>
-            </div>
             <div className="stat-card">
               <div className="stat-number font-display">1</div>
               <div className="stat-label font-mono">Prod App Live</div>
